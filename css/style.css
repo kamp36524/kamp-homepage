@@ -81,6 +81,10 @@ body {
 .site-footer strong{font-size:22px}
 .site-footer p{margin:6px 0;color:#c7d0c1}
 .footer-info{text-align:right}
+.footer-qr{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:9px;text-decoration:none;color:#c7d0c1}
+.footer-qr img{width:112px;height:112px;background:#fff;padding:7px;border-radius:10px;display:block}
+.footer-qr span{font-size:13px;line-height:1.45;text-align:center;color:#c7d0c1}
+.footer-qr:hover span{color:#fff}
 
 /* Buttons/cards */
 .btn{
