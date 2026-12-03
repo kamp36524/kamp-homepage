@@ -81,6 +81,7 @@
     text-align: center;
     color: #173052;
     overflow: hidden;
+    background: linear-gradient(180deg, #e9f1fb 0%, #f2ecf6 46%, #fdf3ea 100%);
 }
 .home-hero::before {
     content: "";
@@ -148,6 +149,21 @@
 .home-hero .btn-outline:hover {
     background: #173052;
     color: #fff;
+}
+/* 모바일: 와이드 그래픽이 잘리지 않도록 전체를 하단에 표시(contain), 텍스트는 상단 연한 배경 위 */
+@media (max-width: 767px) {
+    .home-hero {
+        min-height: auto;
+        padding: 40px 20px calc(56.3vw + 72px);
+    }
+    .home-hero::before {
+        background-size: contain;
+        background-position: center bottom;
+        transform: none;
+    }
+    .home-hero::after {
+        background: transparent;
+    }
 }
 
 /* ============================================
