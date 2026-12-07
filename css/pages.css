@@ -87,9 +87,16 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: url("/images/home/vision-bg.webp") center center / cover no-repeat;
+    background: url("/images/home/vision-bg.webp") center bottom / cover no-repeat;
     transform: scale(1.01);
     z-index: 0;
+}
+.home-hero .hero-logo {
+    display: block;
+    width: min(220px, 44vw);
+    height: auto;
+    margin: 0 auto 24px;
+    filter: drop-shadow(0 2px 10px rgba(255, 255, 255, .55));
 }
 .home-hero::after {
     content: "";
@@ -150,19 +157,15 @@
     background: #173052;
     color: #fff;
 }
-/* 모바일: 와이드 그래픽이 잘리지 않도록 전체를 하단에 표시(contain), 텍스트는 상단 연한 배경 위 */
+/* 모바일: 스카이라인 배경은 cover(하단 고정), 로고는 독립 요소로 항상 온전히 표시 */
 @media (max-width: 767px) {
     .home-hero {
-        min-height: auto;
-        padding: 40px 20px calc(56.3vw + 72px);
+        min-height: 520px;
+        padding: 54px 20px;
     }
-    .home-hero::before {
-        background-size: contain;
-        background-position: center bottom;
-        transform: none;
-    }
-    .home-hero::after {
-        background: transparent;
+    .home-hero .hero-logo {
+        width: min(180px, 42vw);
+        margin-bottom: 18px;
     }
 }
 
