@@ -65,7 +65,7 @@ document.addEventListener("DOMContentLoaded", function () {
     a.setAttribute("href", "/seminar-apply?id=" + id);
     a.innerHTML =
       '<div class="seminar-image">' +
-        '<img src="' + attr(s.poster || s.summary || "") + '" alt="' + attr(s.title) + '">' +
+        '<img src="' + attr(s.poster || s.summary || "") + '" alt="' + attr(s.title) + '" loading="lazy" decoding="async">' +
         '<span class="seminar-status ended">종료</span>' +
       "</div>";
     return a;

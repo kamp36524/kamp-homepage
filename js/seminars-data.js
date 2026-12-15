@@ -53,7 +53,7 @@ window.SEMINARS_DATA = {
       '<h3>오시는 길</h3>' +
       '<p>호텔 더 디자이너스 리즈강남프리미어 B1F [Joie de Vivre]<br>' +
       '<span class="info-sub">서울 강남구 봉은사로 113 · 유료 주차 가능</span></p>' +
-      '<img class="info-map" src="/images/seminar/seminar_location.jpeg" alt="오시는 길 지도" onerror="this.style.display=\'none\'">' +
+      '<img class="info-map" src="/images/seminar/seminar_location.webp" alt="오시는 길 지도" onerror="this.style.display=\'none\'">' +
       '<p><a href="https://map.naver.com/p/search/%ED%98%B8%ED%85%94%20%EB%8D%94%20%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88%EC%8A%A4%20%EB%A6%AC%EC%A6%88%EA%B0%95%EB%82%A8%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4" target="_blank" rel="noopener">네이버 지도에서 위치 보기 →</a></p>',
     dates: [
       { label: "11월 9일 (월) · 1부", fee: "3만원 (부가세 포함)" },
@@ -67,8 +67,8 @@ window.SEMINARS_DATA = {
     title: "두바이 프리미엄 부동산 투자 설명회",
     status: "ended",
     date: "2026-10-27",
-    poster: "/images/seminar/dubai-forum-thumb.png",
-    summary: "/images/seminar/dubai-forum.png",
+    poster: "/images/seminar/dubai-forum-thumb.webp",
+    summary: "/images/seminar/dubai-forum.webp",
     schedule: "10월 27일(화) (오후 2시~4시)",
     place: "서울스퀘어 13층 13K 회의실",
     fee: "1만원",
@@ -107,8 +107,8 @@ window.SEMINARS_DATA = {
     titleHtml: "[KAMP 특강]<br>8.3 세제개편, 못다한 이야기",
     status: "ended",
     date: "2026-09-28",   // 등록/진행 기준일 (지난 세미나 최신순 정렬에 사용)
-    poster: "/images/seminar/taxforum-thumb.png",
-    summary: "/images/seminar/taxforum-detail.png",
+    poster: "/images/seminar/taxforum-thumb.webp",
+    summary: "/images/seminar/taxforum-detail.webp",
     schedule: "9월 28일(월) (오후 3시~5시)",
     place: "호텔 더 디자이너스 리즈강남프리미어 B1F",
     fee: "1회 3만원 (부가세 포함)",
@@ -142,7 +142,7 @@ window.SEMINARS_DATA = {
       '<p>한국자산관리원 맞은편<br>' +
       '호텔 더 디자이너스 리즈강남프리미어 B1F [Joie de Vivre]<br>' +
       '<span class="info-sub">강남구 봉은사로 113 · 유료 주차 가능</span></p>' +
-      '<img class="info-map" src="/images/seminar/seminar_location.jpeg" alt="오시는 길 지도" onerror="this.style.display=\'none\'">' +
+      '<img class="info-map" src="/images/seminar/seminar_location.webp" alt="오시는 길 지도" onerror="this.style.display=\'none\'">' +
       '<p><a href="https://map.kakao.com/?q=%ED%98%B8%ED%85%94%20%EB%8D%94%20%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88%EC%8A%A4%20%EB%A6%AC%EC%A6%88%EA%B0%95%EB%82%A8%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4" target="_blank" rel="noopener">카카오맵에서 위치 보기 →</a></p>' +
       '<h3>신청 및 문의</h3>' +
       '<p>홈페이지에서 바로 신청하실 수 있으며, 고종완과 함께 오픈채팅방에서도 신청 가능합니다.<br>' +
@@ -156,8 +156,8 @@ window.SEMINARS_DATA = {
     title: "경매 & NPL 입문과정",
     status: "ended",
     date: "2026-09-21",   // 등록/진행 기준일 (지난 세미나 최신순 정렬에 사용)
-    poster: "/images/seminar/seminar-4.png",
-    summary: "/images/seminar/npl-intro-detail.png",
+    poster: "/images/seminar/seminar-4.webp",
+    summary: "/images/seminar/npl-intro-detail.webp",
     schedule: "경매 8/24·8/31 · NPL 9/14·9/21 (오후 6시 30분~8시 30분)",
     place: "호텔 더 디자이너스 리즈강남프리미어 B1F",
     fee: "각 과정 2주 30만원 (부가세 포함) · 할인 별도",
@@ -178,7 +178,7 @@ window.SEMINARS_DATA = {
       '<h3>오시는 길</h3>' +
       '<p>호텔 더 디자이너스 리즈강남프리미어 B1F [Joie de Vivre]<br>' +
       '<span class="info-sub">강남구 봉은사로 113 · 유료 주차 가능</span></p>' +
-      '<img class="info-map" src="/images/seminar/seminar_location.jpeg" alt="오시는 길 지도" onerror="this.style.display=\'none\'">' +
+      '<img class="info-map" src="/images/seminar/seminar_location.webp" alt="오시는 길 지도" onerror="this.style.display=\'none\'">' +
       '<p><a href="https://map.kakao.com/?q=%ED%98%B8%ED%85%94%20%EB%8D%94%20%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88%EC%8A%A4%20%EB%A6%AC%EC%A6%88%EA%B0%95%EB%82%A8%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4" target="_blank" rel="noopener">카카오맵에서 위치 보기 →</a></p>',
     dates: [
       "경매 입문 과정 (8/24, 8/31)",
