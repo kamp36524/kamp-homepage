@@ -1866,3 +1866,21 @@
 .img-lightbox-x:hover {
     background: rgba(255, 255, 255, .3);
 }
+
+/* 상담 폼: 분야별 조건부 표시 */
+.consult-form [data-show-for][hidden] { display: none !important; }
+.consult-form .inline-note {
+    margin: 0;
+    padding: 12px 14px;
+    background: var(--primary-soft);
+    border: 1px solid #dbe6c8;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #3a4a2a;
+    line-height: 1.6;
+}
+.consult-form .inline-note a {
+    color: var(--primary-dark);
+    font-weight: 700;
+    text-decoration: underline;
+}

@@ -53,14 +53,14 @@
           <div class="form-grid">
             <div class="form-field"><label for="name">이름 *</label><input id="name" name="name" required></div>
             <div class="form-field"><label for="phone">휴대폰 번호 *</label><input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="010-0000-0000" required></div>
-            <div class="form-field">
+            <div class="form-field" data-show-for="clinic auction rebuild">
               <label for="age">연령대</label>
               <select id="age" name="age">
                 <option value="">선택</option>
                 <option>30대 이하</option><option>40대</option><option>50대</option><option>60대 이상</option>
               </select>
             </div>
-            <div class="form-field">
+            <div class="form-field" data-show-for="clinic auction rebuild legal">
               <label for="income">연 소득대 (선택)</label>
               <select id="income" name="income">
                 <option value="">선택</option>
@@ -70,39 +70,38 @@
           </div>
         </div>
 
-        <!-- ② 상담 희망 -->
+        <!-- ② 상담 분야 -->
         <div class="form-section">
-          <h3 class="form-section-title">상담 희망</h3>
+          <h3 class="form-section-title">상담 분야</h3>
           <div class="form-grid">
             <div class="form-field full">
               <label for="category">상담 분야 *</label>
               <select id="category" name="category" required>
                 <option value="">선택해 주세요</option>
-                <option>KAMP 세미나</option><option>KAMP 클리닉</option><option>KAMP 경매</option>
-                <option>법률·세무 자문</option><option>재건축·재개발 자문</option><option>기타</option>
+                <option data-key="seminar">KAMP 세미나</option>
+                <option data-key="clinic">KAMP 클리닉</option>
+                <option data-key="auction">KAMP 경매</option>
+                <option data-key="legal">법률·세무 자문</option>
+                <option data-key="rebuild">재건축·재개발 자문</option>
+                <option data-key="etc">기타</option>
               </select>
             </div>
-            <div class="form-field"><label for="consult_date">상담 희망 날짜</label><input id="consult_date" name="consult_date" type="date"></div>
-            <div class="form-field">
+            <div class="form-field full" data-show-for="seminar">
+              <p class="inline-note">세미나 신청은 <a href="/seminar">세미나 페이지</a>에서 바로 하실 수 있습니다. 여기서는 세미나 관련 문의를 남겨 주세요.</p>
+            </div>
+            <div class="form-field" data-show-for="clinic auction legal rebuild etc"><label for="consult_date">상담 희망 날짜</label><input id="consult_date" name="consult_date" type="date"></div>
+            <div class="form-field" data-show-for="clinic auction legal rebuild etc">
               <label for="consult_time">희망 시간대</label>
               <select id="consult_time" name="consult_time">
                 <option value="">선택</option>
                 <option>오전 (9~12시)</option><option>오후 (12~18시)</option><option>저녁 (18시 이후)</option>
               </select>
             </div>
-            <div class="form-field full">
-              <label>상담 방식</label>
-              <div class="radio-row">
-                <label class="radio-chip"><input type="radio" name="consult_method" value="방문 상담"><span>방문</span></label>
-                <label class="radio-chip"><input type="radio" name="consult_method" value="전화 상담"><span>전화</span></label>
-                <label class="radio-chip"><input type="radio" name="consult_method" value="화상 상담"><span>화상</span></label>
-              </div>
-            </div>
           </div>
         </div>
 
         <!-- ③ 상담 목적 -->
-        <div class="form-section">
+        <div class="form-section" data-show-for="clinic auction legal rebuild">
           <h3 class="form-section-title">상담 목적 <span class="field-hint">(복수 선택 가능)</span></h3>
           <div class="check-group">
             <label class="check-chip"><input type="checkbox" name="purpose" value="내 집 마련"><span>내 집 마련</span></label>
@@ -117,7 +116,7 @@
         </div>
 
         <!-- ④ 자산 현황 -->
-        <div class="form-section">
+        <div class="form-section" data-show-for="clinic auction legal rebuild">
           <h3 class="form-section-title">자산 현황 <span class="field-hint">(선택 · 상담 준비에 도움이 됩니다)</span></h3>
           <div class="form-grid">
             <div class="form-field">
@@ -144,7 +143,7 @@
 
         <!-- ⑤ 상담 내용 -->
         <div class="form-section">
-          <h3 class="form-section-title">상담 내용 *</h3>
+          <h3 class="form-section-title" id="content-title">상담 내용 *</h3>
           <div class="form-grid">
             <div class="form-field full">
               <textarea id="content" name="content" required placeholder="상담 받고 싶은 내용을 자유롭게 작성해 주세요.&#10;보유 부동산이 있으시면 물건별로 아래 정보를 함께 적어주시면 상담이 빨라집니다.&#10;· 소재지 / 평형&#10;· 취득 시기 · 매입가&#10;· 현재 시세 / 대출&#10;· 임대(전세·월세) 현황&#10;· 매도 / 보유 등 계획"></textarea>
@@ -165,7 +164,7 @@
           </div>
         </div>
 
-        <label class="agreement"><input type="checkbox" name="privacy_agreement" required><span>개인정보(자산·소득 등 민감정보 포함) 수집·이용 및 상담 연락에 동의합니다.</span></label>
+        <label class="agreement"><input type="checkbox" name="privacy_agreement" required><span id="agreement-text">개인정보(자산·소득 등 민감정보 포함) 수집·이용 및 상담 연락에 동의합니다.</span></label>
         <button class="btn btn-primary" type="submit">상담 신청하기</button>
         <div id="form-message" class="form-message" role="status"></div>
       </form>
@@ -174,17 +173,53 @@
 </main>
 <script src="/js/form.js" defer></script>
 <script>
-  // 다른 페이지에서 ?category=... 로 진입 시 상담 분야 자동 선택
+  // 상담 분야에 따라 입력 섹션을 다르게 표시 (조건부 표시)
   document.addEventListener("DOMContentLoaded", function () {
+    var form = document.getElementById("consult-form");
+    if (!form) return;
+    var catSel = document.getElementById("category");
+    var conds = form.querySelectorAll("[data-show-for]");
+    var contentEl = document.getElementById("content");
+    var contentTitle = document.getElementById("content-title");
+    var agreeText = document.getElementById("agreement-text");
+    var DEFAULT_PH = contentEl ? contentEl.getAttribute("placeholder") : "";
+    var SEMINAR_PH = "문의하실 내용을 자유롭게 작성해 주세요. (관심 세미나·희망 일정 등)";
+
+    function currentKey() {
+      var opt = catSel.options[catSel.selectedIndex];
+      return opt ? (opt.getAttribute("data-key") || "") : "";
+    }
+    function apply() {
+      var key = currentKey();
+      Array.prototype.forEach.call(conds, function (el) {
+        var list = (el.getAttribute("data-show-for") || "").split(/\s+/);
+        var show = !!key && list.indexOf(key) !== -1;
+        el.hidden = !show;
+        // 숨긴 항목은 전송·검증에서 제외
+        Array.prototype.forEach.call(el.querySelectorAll("input,select,textarea"), function (f) {
+          f.disabled = !show;
+        });
+      });
+      var light = (key === "seminar" || key === "etc" || key === "");
+      if (contentTitle) contentTitle.textContent = (key === "seminar" ? "문의 내용 *" : "상담 내용 *");
+      if (contentEl) contentEl.setAttribute("placeholder", key === "seminar" ? SEMINAR_PH : DEFAULT_PH);
+      if (agreeText) agreeText.textContent = light
+        ? "개인정보 수집·이용 및 상담 연락에 동의합니다."
+        : "개인정보(자산·소득 등 민감정보 포함) 수집·이용 및 상담 연락에 동의합니다.";
+    }
+
+    // 다른 페이지에서 ?category=... 로 진입 시 상담 분야 자동 선택
     try {
       var cat = new URLSearchParams(location.search).get("category");
-      if (!cat) return;
-      var sel = document.getElementById("category");
-      if (!sel) return;
-      for (var i = 0; i < sel.options.length; i++) {
-        if (sel.options[i].value === cat || sel.options[i].text === cat) { sel.selectedIndex = i; break; }
+      if (cat) {
+        for (var i = 0; i < catSel.options.length; i++) {
+          if (catSel.options[i].value === cat || catSel.options[i].text === cat) { catSel.selectedIndex = i; break; }
+        }
       }
     } catch (e) {}
+
+    catSel.addEventListener("change", apply);
+    apply();
   });
 </script>
 
