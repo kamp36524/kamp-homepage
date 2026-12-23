@@ -53,14 +53,14 @@
           <div class="form-grid">
             <div class="form-field"><label for="name">이름 *</label><input id="name" name="name" required></div>
             <div class="form-field"><label for="phone">휴대폰 번호 *</label><input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="010-0000-0000" required></div>
-            <div class="form-field" data-show-for="clinic auction rebuild">
+            <div class="form-field" data-show-for="clinic">
               <label for="age">연령대</label>
               <select id="age" name="age">
                 <option value="">선택</option>
                 <option>30대 이하</option><option>40대</option><option>50대</option><option>60대 이상</option>
               </select>
             </div>
-            <div class="form-field" data-show-for="clinic auction rebuild legal">
+            <div class="form-field" data-show-for="clinic">
               <label for="income">연 소득대 (선택)</label>
               <select id="income" name="income">
                 <option value="">선택</option>
@@ -100,8 +100,8 @@
           </div>
         </div>
 
-        <!-- ③ 상담 목적 -->
-        <div class="form-section" data-show-for="clinic auction legal rebuild">
+        <!-- ③ 상담 목적 (클리닉 전용) -->
+        <div class="form-section" data-show-for="clinic">
           <h3 class="form-section-title">상담 목적 <span class="field-hint">(복수 선택 가능)</span></h3>
           <div class="check-group">
             <label class="check-chip"><input type="checkbox" name="purpose" value="내 집 마련"><span>내 집 마련</span></label>
@@ -115,8 +115,8 @@
           </div>
         </div>
 
-        <!-- ④ 자산 현황 -->
-        <div class="form-section" data-show-for="clinic auction legal rebuild">
+        <!-- ④ 자산 현황 (클리닉 전용) -->
+        <div class="form-section" data-show-for="clinic">
           <h3 class="form-section-title">자산 현황 <span class="field-hint">(선택 · 상담 준비에 도움이 됩니다)</span></h3>
           <div class="form-grid">
             <div class="form-field">
@@ -136,6 +136,129 @@
               <label for="cash_available">투자 가능 현금</label>
               <select id="cash_available" name="cash_available">
                 <option value="">선택</option><option>1억 이하</option><option>1억~5억</option><option>5억~10억</option><option>10억 이상</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- ④-A 경매 투자 정보 (경매 전용) -->
+        <div class="form-section" data-show-for="auction">
+          <h3 class="form-section-title">경매 투자 정보</h3>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="auction_experience">경매 경험</label>
+              <select id="auction_experience" name="auction_experience">
+                <option value="">선택</option>
+                <option>처음(입문)</option><option>입찰 경험 있음</option><option>낙찰·명도 경험 있음</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="auction_region">관심 지역</label>
+              <input id="auction_region" name="auction_region" placeholder="예: 서울 강남 · 경기 성남">
+            </div>
+            <div class="form-field">
+              <label for="auction_purpose">투자 목적</label>
+              <select id="auction_purpose" name="auction_purpose">
+                <option value="">선택</option>
+                <option>실거주</option><option>임대수익</option><option>시세차익(단기)</option><option>장기보유</option><option>사업장 활용</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="auction_budget">투자 가능 자금</label>
+              <select id="auction_budget" name="auction_budget">
+                <option value="">선택</option><option>1억 이하</option><option>1억~3억</option><option>3억~5억</option><option>5억~10억</option><option>10억 이상</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="auction_loan">대출(경락잔금대출) 활용</label>
+              <select id="auction_loan" name="auction_loan">
+                <option value="">선택</option><option>활용 예정</option><option>미정</option><option>전액 현금</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-field full" style="margin-top:14px">
+            <label>관심 물건 유형 <span class="field-hint">(복수 선택 가능)</span></label>
+            <div class="check-group">
+              <label class="check-chip"><input type="checkbox" name="auction_property_type" value="아파트·주거"><span>아파트·주거</span></label>
+              <label class="check-chip"><input type="checkbox" name="auction_property_type" value="빌라·다세대"><span>빌라·다세대</span></label>
+              <label class="check-chip"><input type="checkbox" name="auction_property_type" value="오피스텔"><span>오피스텔</span></label>
+              <label class="check-chip"><input type="checkbox" name="auction_property_type" value="상가·근린"><span>상가·근린</span></label>
+              <label class="check-chip"><input type="checkbox" name="auction_property_type" value="토지"><span>토지</span></label>
+              <label class="check-chip"><input type="checkbox" name="auction_property_type" value="공장·창고"><span>공장·창고</span></label>
+              <label class="check-chip"><input type="checkbox" name="auction_property_type" value="지식산업센터"><span>지식산업센터</span></label>
+              <label class="check-chip"><input type="checkbox" name="auction_property_type" value="기타"><span>기타</span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- ④-B 법률·세무 상담 정보 (법률·세무 전용) -->
+        <div class="form-section" data-show-for="legal">
+          <h3 class="form-section-title">법률·세무 상담 정보</h3>
+          <div class="form-field full">
+            <label>세부 분야 <span class="field-hint">(복수 선택 가능)</span></label>
+            <div class="check-group">
+              <label class="check-chip"><input type="checkbox" name="legal_field" value="양도소득세"><span>양도소득세</span></label>
+              <label class="check-chip"><input type="checkbox" name="legal_field" value="취득·보유세"><span>취득·보유세</span></label>
+              <label class="check-chip"><input type="checkbox" name="legal_field" value="증여·상속세"><span>증여·상속세</span></label>
+              <label class="check-chip"><input type="checkbox" name="legal_field" value="종합부동산세"><span>종합부동산세</span></label>
+              <label class="check-chip"><input type="checkbox" name="legal_field" value="임대차·명도 분쟁"><span>임대차·명도 분쟁</span></label>
+              <label class="check-chip"><input type="checkbox" name="legal_field" value="계약·등기"><span>계약·등기</span></label>
+              <label class="check-chip"><input type="checkbox" name="legal_field" value="경매 권리분석"><span>경매 권리분석</span></label>
+              <label class="check-chip"><input type="checkbox" name="legal_field" value="기타"><span>기타</span></label>
+            </div>
+          </div>
+          <div class="form-grid" style="margin-top:14px">
+            <div class="form-field">
+              <label for="legal_property_type">대상 부동산 유형</label>
+              <select id="legal_property_type" name="legal_property_type">
+                <option value="">선택</option><option>아파트·주택</option><option>상가·근린</option><option>토지</option><option>오피스텔</option><option>기타</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="legal_stage">현재 단계</label>
+              <select id="legal_stage" name="legal_stage">
+                <option value="">선택</option><option>계획·검토 중</option><option>거래 진행 중</option><option>신고·납부 임박</option><option>분쟁·소송 발생</option>
+              </select>
+            </div>
+            <div class="form-field full">
+              <label for="legal_support">희망 지원</label>
+              <select id="legal_support" name="legal_support">
+                <option value="">선택</option><option>절세 전략 수립</option><option>세금 신고 대리</option><option>계약서 검토</option><option>분쟁·소송 대응</option><option>등기 처리</option><option>기타</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- ④-C 재건축·재개발 상담 정보 (재건축·재개발 전용) -->
+        <div class="form-section" data-show-for="rebuild">
+          <h3 class="form-section-title">재건축·재개발 상담 정보</h3>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="rebuild_role">구분</label>
+              <select id="rebuild_role" name="rebuild_role">
+                <option value="">선택</option><option>조합원(물건 보유)</option><option>투자 검토(매수 전)</option><option>사업 관계자</option><option>기타</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="rebuild_zone">대상 구역·단지</label>
+              <input id="rebuild_zone" name="rebuild_zone" placeholder="예: 서울 ○○구역 / ○○아파트">
+            </div>
+            <div class="form-field">
+              <label for="rebuild_property_type">물건 유형</label>
+              <select id="rebuild_property_type" name="rebuild_property_type">
+                <option value="">선택</option><option>아파트</option><option>빌라·다세대</option><option>단독·다가구</option><option>상가</option><option>토지</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="rebuild_stage">사업 단계</label>
+              <select id="rebuild_stage" name="rebuild_stage">
+                <option value="">선택</option><option>구역지정 이전</option><option>정비구역 지정</option><option>추진위~조합설립</option><option>사업시행인가</option><option>관리처분</option><option>이주·철거·착공</option><option>잘 모름</option>
+              </select>
+            </div>
+            <div class="form-field full">
+              <label for="rebuild_purpose">상담 목적</label>
+              <select id="rebuild_purpose" name="rebuild_purpose">
+                <option value="">선택</option><option>투자성·사업성 분석</option><option>권리가액·분담금 추정</option><option>매수·매도 타이밍</option><option>입주권·분양권</option><option>조합·분쟁</option><option>기타</option>
               </select>
             </div>
           </div>
@@ -200,7 +323,8 @@
           f.disabled = !show;
         });
       });
-      var light = (key === "seminar" || key === "etc" || key === "");
+      // 민감정보(자산·소득) 수집은 자산 현황을 받는 클리닉에서만 → 그 외는 동의 문구를 간소화
+      var light = (key !== "clinic");
       if (contentTitle) contentTitle.textContent = (key === "seminar" ? "문의 내용 *" : "상담 내용 *");
       if (contentEl) contentEl.setAttribute("placeholder", key === "seminar" ? SEMINAR_PH : DEFAULT_PH);
       if (agreeText) agreeText.textContent = light
