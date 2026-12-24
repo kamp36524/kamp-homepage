@@ -343,6 +343,8 @@
     } catch (e) {}
 
     catSel.addEventListener("change", apply);
+    // 제출 후 form.reset() 등으로 분야가 초기화되면, 리셋 완료 후 조건부 표시를 다시 적용
+    form.addEventListener("reset", function () { setTimeout(apply, 0); });
     apply();
   });
 </script>
