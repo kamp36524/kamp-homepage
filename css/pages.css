@@ -492,6 +492,20 @@
     background: var(--primary-soft);
     font-weight: 700;
 }
+/* form-field 안에 중첩된 체크/라디오 칩: 공통 input 스타일(width:100%·padding)에 영향받지 않도록 복원 */
+.form-field .check-chip input,
+.form-field .radio-chip input {
+    width: 17px;
+    height: 17px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+}
+.form-field .check-chip,
+.form-field .radio-chip {
+    font-weight: 400;
+}
 .radio-row {
     display: flex;
     flex-wrap: wrap;
